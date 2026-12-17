@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Pemesanan Barang</title>
+</head>
+<body>
+
+    <!-- Menu Navigasi Atas -->
+    <table border="1" width="100%" cellpadding="5">
+        <tr>
+            <td align="center"><a href="#">Home</a></td>
+            <td align="center"><a href="#">Generate Link</a></td>
+            <td align="center"><a href="#">Transaction History</a></td>
+            <td align="center"><a href="#">Policy</a></td>
+            <td align="center"><a href="#">Logout</a></td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <!-- Form Utama -->
+    <form action="hasil.html" method="GET">
+        <!-- Tabel Pembungkus Utama (2 Kolom Kiri & Kanan) -->
+        <table border="0" cellpadding="5">
+            <tr valign="top">
+                
+                <!-- KOLOM KIRI: Gambar + Input File + Tombol -->
+                <td width="220" align="center">
+                    <table border="1" width="180" height="180">
+                        <tr>
+                            <td align="center" valign="middle">
+                                <img src="" alt="gaun" width="100" height="150">
+                            </td>
+                        </tr>
+                    </table>
+                    <br><br>
+                    <button type="button">Upload Picture</button>
+                </td>
+
+                <!-- KOLOM KANAN: Semua Form Input Isian -->
+                <td>
+                    <table border="0" cellpadding="5">
+                        <tr>
+                            <td>Title Here :</td>
+                            <td><input type="text" name="title" value="" size="35"></td>
+                        </tr>
+                        <tr valign="top">
+                            <td>Description :</td>
+                            <td>
+                                <textarea name="description" rows="4" cols="33">Year : 2026&#10;Model : &#10;Condition : Mint</textarea>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Account Number :</td>
+                            <td><input type="text" name="account_number" value="085636029536" size="35"></td>
+                        </tr>
+                        <tr>
+                            <td>Bank :</td>
+                            <td>
+                                <select name="bank">
+                                    <option value="HSBC" selected>HSBC</option>
+                                    <option value="BCA">BCA</option>
+                                    <option value="Mandiri">Mandiri</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Account Holder :</td>
+                            <td><input type="text" name="account_holder" value="Name Here" size="35"></td>
+                        </tr>
+                        <tr>
+                            <td>Transaction :</td>
+                            <td>
+                                <input type="number" name="transaction" value="1" min="1" max="10">
+                                <br>
+                                <small>* if the transaction is for 3 person, choose 3 from the drop-down list</small>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td>
+                                <input type="checkbox" name="send_mobile" checked> Send to Mobile Phone<br>
+                                <input type="checkbox" name="send_email" checked> Send to Email
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Send to Mobile Phone :</td>
+                            <td><input type="text" name="phone_number" value="1234567890, 1234567891" size="35"></td>
+                        </tr>
+                        <tr>
+                            <td>Send to Email :</td>
+                            <td><input type="text" name="email_address" value="mfmm2g13@soton.ac.uk, fys_06@yahoo.com" size="35"></td>
+                        </tr>
+                    </table>
+                </td>
+
+            </tr>
+
+            <!-- BARIS BISA DIISI TOMBOL GENERATE (DI TENGAH BWAH) -->
+            <tr>
+                <td colspan="2" align="center">
+                    <br>
+                    <input type="submit" value="Generate Nabr Link">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
